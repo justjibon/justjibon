@@ -48,12 +48,15 @@ I like figuring things out. I explore emerging tech, follow interesting ideas, a
 
 </div>
 
+## Contributions
+
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahfuzallum/mahfuzallum/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/mahfuzallum/mahfuzallum/output/snake-light.svg" width="100%" alt="A snake moving through mahfuzallum's GitHub contribution graph.">
-  </picture>
-</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fr-ost/fr-ost/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fr-ost/fr-ost/output/github-contribution-grid-snake.svg" />
+  <img alt="Animation of a snake moving through Shahriar's GitHub contribution graph" src="https://raw.githubusercontent.com/fr-ost/fr-ost/output/github-contribution-grid-snake.svg" />
+</picture>
 
 ---
 
