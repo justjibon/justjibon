@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/justjibon/justjibon/main/banner.svg" alt="Nazrul Islam Jibon — Researcher · Creator · Builder" width="100%"/>
+<img src="./banner.svg" alt="Nazrul Islam Jibon — Researcher · Creator · Builder" width="100%"/>
 
 <br/>
 
@@ -14,7 +14,7 @@
 
 ---
 
-### 👋 Hey, I'm Nazrul Islam Jibon
+### 👋 Hey, I'm Jibon
 
 I like figuring things out. I explore emerging tech, follow interesting ideas, and build useful things along the way.
 
@@ -27,7 +27,13 @@ I like figuring things out. I explore emerging tech, follow interesting ideas, a
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/justjibon/justjibon/main/github-stats.svg" alt="GitHub stats" width="100%"/>
+<img src="./github-stats.svg" alt="Selected projects: RedactPad, NAZ Vault, GPT Text Corrector, and NAZ IPTV" width="100%"/>
+
+</div>
+
+<div align="center">
+
+<sub><a href="https://github.com/justjibon/RedactPad">RedactPad</a> · <a href="https://github.com/justjibon/NAZ-Vault">NAZ-Vault</a> · <a href="https://github.com/justjibon/gpt-text-corrector">gpt-text-corrector</a> · <a href="https://github.com/justjibon/NAZ-IPTV">NAZ-IPTV</a></sub>
 
 </div>
 
