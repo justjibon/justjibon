@@ -48,6 +48,13 @@ I like figuring things out. I explore emerging tech, follow interesting ideas, a
 
 </div>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahfuzallum/mahfuzallum/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/mahfuzallum/mahfuzallum/output/snake-light.svg" width="100%" alt="A snake moving through mahfuzallum's GitHub contribution graph.">
+  </picture>
+</div>
+
 ---
 
 <div align="center">
